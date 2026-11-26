@@ -15,7 +15,7 @@
 
 ### Languages
   - **C/C++**: 30'000+ lines across 30 projects
-  - **Python**: 4000+ lines
+  - **Python**: 7000+ lines
   - **Lua**: 2000+ lines
   - **C#**: 1000+ lines
 
